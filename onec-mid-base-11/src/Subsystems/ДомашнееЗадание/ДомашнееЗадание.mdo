@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Subsystem xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="8f7f2a9a-911a-4fd0-bbda-fdd5ca6d632d">
+  <name>ДомашнееЗадание</name>
+  <synonym>
+    <key>ru</key>
+    <value>Домашнее задание</value>
+  </synonym>
+  <includeHelpInContents>true</includeHelpInContents>
+  <includeInCommandInterface>true</includeInCommandInterface>
+  <content>Catalog.ДЗ_Должности</content>
+  <content>Catalog.ДЗ_КонтактныеЛица</content>
+</mdclass:Subsystem>
